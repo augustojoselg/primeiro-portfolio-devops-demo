@@ -1,0 +1,4 @@
+# O build precisa apenas do Dockerfile e do código da API.
+*
+!app.py
+!Dockerfile

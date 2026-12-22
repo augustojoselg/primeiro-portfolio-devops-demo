@@ -1,0 +1,16 @@
+# Ambiente local pode conter segredos. Versione apenas modelos.
+.env
+.env.*
+!.env.example
+
+# Dependências e saídas geradas podem ser recriadas.
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
