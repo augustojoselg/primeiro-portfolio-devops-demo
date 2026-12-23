@@ -33,4 +33,3 @@ class AppTest(TestCase):
         self.assertIn(b"demo_requests_total 1", self.request("/metrics"))
         self.assertIn(b"404 Not Found", self.request("/inexistente"))
         self.assertIn(b"rota nao encontrada", self.request("/inexistente"))
-        self.assertIn(b"200 OK", self.request("/inexistente"))
