@@ -29,7 +29,7 @@ class App(BaseHTTPRequestHandler):
         elif self.path in {"/", "/healthz"}:
             self.reply(HTTPStatus.OK, "application/json", json.dumps({"status": "ok"}).encode())
         else:
-            self.reply(HTTPStatus.NOT_FOUND, "application/json", b'{"erro":"rota inexistente"}')
+            self.reply(HTTPStatus.NOT_FOUND, "application/json", b'{"erro":"rota nao encontrada"}')
 
     def reply(self, status, content_type, body):
         # O tipo e o tamanho permitem ao cliente interpretar a resposta.
